@@ -1,15 +1,15 @@
 Our purpose is for users to be able to:
 
 * access an instance of `Jupyterhub`
-* login with CILogon credentials (connected previously to their XSEDE account)
+* login with CILogon credentials (connected previously to the user's XSEDE account)
 * do computing on an HPC computing node
-* be able to spawn workers with IPython Parallel
+* be able to spawn engines with IPython Parallel
 
-## What are advantages and disadvantages of using a custom `Spawner` against a `KernelSpec`?
+## What are advantages and disadvantages of using a custom Spawner against a KernelSpec?
 
 ### Custom Spawner
 
-A `Spawner` is the part of the `Jupyterhub` architecture that takes care of launching the Jupyter notebook processes, for example [`DockerSpawner`](https://github.com/jupyter/dockerspawner) spawns notebook in a Docker container for each user.
+A `Spawner` is the part of the `Jupyterhub` architecture that takes care of launching the Jupyter notebook processes, for example [`DockerSpawner`](https://github.com/jupyter/dockerspawner) spawns notebooks in a Docker container for each user.
 
 A proof-of-concept implementation is available in `RemoteSpawner`, see http://zonca.github.io/2015/04/jupyterhub-hpc.html. Here the Jupyterhub instance takes care of launching a job via `qsub` on a supercomputer, the job consists of `jupyterhub-singleuser` with proper configuration.
 `jupyterhub-singleuser` is a thin wrapper around `Jupyter Notebook`, so the full notebook is running on a single computing node of a cluster with SSH tunneling of the required ports so that the Jupyterhub instance can proxy the notebook to the user's browser.
