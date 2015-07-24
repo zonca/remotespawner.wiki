@@ -1,4 +1,27 @@
 ## Get the certificate
 
-Connect to the instance with the Jupyterhub running in "local mode" and load this notebook:
+Connect to the instance with the Jupyterhub running in "local mode" and load this notebook by drag-n-drop the .ipynb to your Jupyter dashboard:
 
+https://gist.github.com/zonca/af9fde9719ef5dc031e0
+
+At cell 14, you have to click on that link, login with UCSD single signon, and then wait 1 minute for the redirect to fail, then paste the redirection URL to the cell below.
+
+This will create a certificate `usercreds` in your home folder on the Jupyterhub instance.
+If everything is setup correctly you should be able to ssh passwordless from the Jupyterhub instance to Comet running:
+
+    gsissh comet.sdsc.edu
+
+**Important**: I assumed everywhere that the username is the same on the Jupyterhub instance and on Comet...
+
+## Configure SSH passwordless from Comet to the Jupyterhub instance
+
+On comet:
+
+    ssh-copy-id jupyterhubinstancehostname.edu 
+
+## Connect to the Jupyterhub-Comet instance
+
+Now connect with the browser to port 9000 on the instance, login with your ssh user credentials (not Comet), this should spawn a Jupyter instance on Comet.
+You can check if this works by logging in to Comet and typing:
+
+    qstat -u yourusername
