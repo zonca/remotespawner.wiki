@@ -19,6 +19,8 @@ On comet:
 
     ssh-copy-id jupyterhubinstancehostname.edu 
 
+Please ssh at least once to verify SSH signature.
+
 ## Connect to the Jupyterhub-Comet instance
 
 Now connect with the browser to port 9000 on the instance, login with your ssh user credentials (not Comet), this should spawn a Jupyter instance on Comet.
