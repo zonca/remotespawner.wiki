@@ -21,6 +21,16 @@ On comet:
 
 Please ssh at least once to verify SSH signature.
 
+## Configure the Python environment on Comet
+
+* install Anaconda Python 3 64 bit in your home on Comet
+* let the installed modify `.bashrc` to add it to your path
+* install the `jupyterhub-singleuser` script:
+
+        cd ~/anaconda*/bin
+        wget https://gist.githubusercontent.com/zonca/6639369d2e588b78cd4a/raw/9b41816f7e4f6dddbb8411ba02c2727de533c5ba/jupyterhub-singleuser
+        chmod u+x jupyterhub-singleuser
+
 ## Connect to the Jupyterhub-Comet instance
 
 Now connect with the browser to port 9000 on the instance, login with your ssh user credentials (not Comet), this should spawn a Jupyter instance on Comet.
