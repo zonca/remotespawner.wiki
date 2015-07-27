@@ -26,7 +26,7 @@ Please ssh at least once to verify SSH signature.
 ## Configure the Python environment on Comet
 
 * install Anaconda Python 3 64 bit in your home on Comet
-* let the installed modify `.bashrc` to add it to your path
+* let the installer modify `.bashrc` to add Anaconda to your path
 * install the `jupyterhub-singleuser` script:
 
         cd ~/anaconda*/bin
