@@ -1,5 +1,7 @@
 ## Get the certificate
 
+This will **not** be necessary once authentication is in place.
+
 Connect to the instance with the Jupyterhub running in "local mode" and load this notebook by drag-n-drop the .ipynb to your Jupyter dashboard:
 
 https://gist.github.com/zonca/af9fde9719ef5dc031e0
