@@ -1,6 +1,12 @@
+## (ONETIME setup) Link your XSEDE and your UC single signon accounts
+
+Follow <http://www.cilogon.org/xsede#TOC-XSEDE-User-Portal>
+
+You should now be able to login to the XSEDE portal with your UC account credentials.
+
 ## Get the certificate
 
-This will **not** be necessary once authentication is in place.
+This will **not** be necessary once authentication is in place. The certificate expires after a few hours, so you will need to repeat this again.
 
 Connect to the instance with the Jupyterhub running in "local mode" and load this notebook by drag-n-drop the .ipynb to your Jupyter dashboard:
 
