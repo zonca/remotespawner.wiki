@@ -17,6 +17,7 @@ At cell 14, you have to click on that link, login with UCSD single signon, and t
 This will create a certificate `usercreds` in your home folder on the Jupyterhub instance.
 If everything is setup correctly you should be able to ssh passwordless from the Jupyterhub instance to Comet running:
 
+    export X509_USER_PROXY=`pwd`/usercreds
     gsissh comet.sdsc.edu
 
 **Important**: I assumed everywhere that the username is the same on the Jupyterhub instance and on Comet...
