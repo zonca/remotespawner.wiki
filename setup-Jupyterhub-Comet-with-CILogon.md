@@ -5,31 +5,15 @@ just the first section, before the part about Globus.
 
 You should now be able to login to the XSEDE portal with your UC account credentials.
 
-## Get the certificate
-
-This will **not** be necessary once authentication is in place. The certificate expires after a few hours, so you will need to repeat this again.
-
-Connect to the instance with the Jupyterhub running in "local mode" and load this notebook by drag-n-drop the .ipynb to your Jupyter dashboard:
-
-https://gist.github.com/zonca/af9fde9719ef5dc031e0
-
-At cell 14, you have to click on that link, login with UCSD single signon, and then wait 1 minute for the redirect to fail, then paste the redirection URL to the cell below.
-
-This will create a certificate `usercreds` in your home folder on the Jupyterhub instance.
-If everything is setup correctly you should be able to ssh passwordless from the Jupyterhub instance to Comet running:
-
-    export X509_USER_PROXY=`pwd`/usercreds
-    gsissh comet.sdsc.edu
-
-**Important**: I assumed everywhere that the username is the same on the Jupyterhub instance and on Comet...
-
 ## Configure SSH passwordless from Comet to the Jupyterhub instance
 
 On comet:
 
-    ssh-copy-id jupyterhubinstancehostname.edu 
+    cp /oasis/scratch/comet/zonca/temp_project/tunnelbot_rsa ~/.ssh
+    chmod 600 ~/.ssh/tunnelbot_rsa
 
-Please ssh at least once to verify SSH signature.
+with this SSH you can setup tunnelling between Comet and the Jupyterhub instance,
+but you cannot actually login to the Jupyterhub instance
 
 ## Configure the Python environment on Comet
 
@@ -45,7 +29,7 @@ Please ssh at least once to verify SSH signature.
 
 ## Connect to the Jupyterhub-Comet instance
 
-Now connect with the browser to port 9000 on the instance, login with your ssh user credentials (not Comet), this should spawn a Jupyter instance on Comet.
+Now connect with the browser to port 9090 on the instance, login with your CILogon credentials, this should spawn a Jupyter instance on Comet.
 You can check if this works by logging in to Comet and typing:
 
     qstat -u yourusername
