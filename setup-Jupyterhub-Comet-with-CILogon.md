@@ -12,7 +12,7 @@ On comet:
     cp /oasis/scratch/comet/zonca/temp_project/tunnelbot_rsa ~/.ssh
     chmod 600 ~/.ssh/tunnelbot_rsa
 
-with this SSH you can setup tunnelling between Comet and the Jupyterhub instance,
+with this SSH private key you can setup tunnelling between Comet and the Jupyterhub instance,
 but you cannot actually login to the Jupyterhub instance
 
 ## Configure the Python environment on Comet
