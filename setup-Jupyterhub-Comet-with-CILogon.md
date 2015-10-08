@@ -5,16 +5,6 @@ just the first section, before the part about Globus.
 
 You should now be able to login to the XSEDE portal with your UC account credentials.
 
-## Configure SSH passwordless from Comet to the Jupyterhub instance
-
-On comet:
-
-    cp /oasis/scratch/comet/zonca/temp_project/tunnelbot_rsa ~/.ssh
-    chmod 600 ~/.ssh/tunnelbot_rsa
-
-with this SSH private key you can setup tunnelling between Comet and the Jupyterhub instance,
-but you cannot actually login to the Jupyterhub instance
-
 ## Configure the Python environment on Comet
 
 * install Anaconda Python 3 64 bit in your home on Comet
@@ -32,4 +22,4 @@ but you cannot actually login to the Jupyterhub instance
 Now connect with the browser to port 9090 on the instance, login with your CILogon credentials, this should spawn a Jupyter instance on Comet.
 You can check if this works by logging in to Comet and typing:
 
-    qstat -u yourusername
+    squeue -u $USER
