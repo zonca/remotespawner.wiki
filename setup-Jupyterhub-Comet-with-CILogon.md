@@ -1,12 +1,12 @@
-## (ONETIME setup) Link your XSEDE and your UC single signon / Google accounts
+## (ONETIME setup) Link your XSEDE and your UC single signon
 
 In order to use Jupyter notebooks on Comet computing nodes, you need to have a XSEDE account with computational hours on Comet and an account supported by CILogon.
-CILogon supports many UC campuses accounts and Google Accounts.
+CILogon supports many UC campuses accounts, unfortunately Google accounts are not supported by Comet.
 
 ### Get a certificate identification from CILogon
 
 * Open <https://cilogon.org>
-* Select your institution as identity provider, or Google
+* Select your institution as identity provider
 * Login with your credentials
 
 You will be redirected back to this page:
